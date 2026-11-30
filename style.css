@@ -1,0 +1,57 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial;}
+
+body { background: #f4f6fb; color: #222; text-align: center; }
+
+
+header { 
+       display: flex;
+       justify-content: space-between; 
+       align-items: center;
+       padding: 15px 30px; 
+       background: white; 
+       }
+header h2 { color: #5b3df5; }
+nav a { margin-right: 15px; 
+        color: #222; 
+        font-weight: bold;
+       }
+nav button {  font-size: 20px; 
+       cursor: pointer; 
+       }
+/* APPLYING CSS TO HERO CLASS */
+.hero { background: linear-gradient(135deg, #5b3df5, #ff4d8d); color: white; padding: 100px 20px; }
+.hero h1 { font-size: 42px; margin-bottom: 15px; }
+.hero p { margin-bottom: 25px; font-size: 18px; }
+
+
+.btn { background: #ffc700; color: #222; padding: 12px 28px; border: none;
+       border-radius: 30px; font-weight: bold;  text-decoration: none; }
+
+
+
+section { padding: 60px 20px; }
+section h2 { color: #5b3df5; font-size: 32px; margin-bottom: 30px; }
+
+
+.box { display: flex;  justify-content: center; gap: 20px; }
+.card { background: white; width: 220px; padding: 30px 15px; 
+         }
+
+.card p { color: #ff4d8d; font-weight: bold; margin-top: 10px; }
+
+
+form { background: white;
+        max-width: 400px;
+         margin: auto; padding: 25px;
+       border-radius: 15px; box-shadow: 0 4px 15px #0002; }
+input, select { width: 100%; padding: 12px; margin-bottom: 15px;
+                border: 2px solid #ddd; border-radius: 8px; font-size: 16px; }
+input:focus { border-color: #5b3df5; outline: none; }
+
+footer { background: #222; color: white; padding: 20px; }
+
+
+body.dark { background: #15131f; color: white; }
+body.dark header, body.dark .card, body.dark form { background: #26223a; }
+body.dark nav a { color: white; }
